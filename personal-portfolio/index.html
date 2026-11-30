@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ahmed is an Artificial Intelligence student interested in machine learning, data science, and intelligent software.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Ahmed | Artificial Intelligence Student</title>
+
+  <script>
+    // Set the saved theme before styles load to avoid a flash of the wrong theme.
+    (() => {
+      try {
+        const savedTheme = localStorage.getItem("ahmedPortfolioTheme");
+        const theme = savedTheme === "light" ? "light" : "dark";
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.setAttribute("data-bs-theme", theme);
+      } catch (error) {
+        // The site still works with the default dark theme if storage is unavailable.
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand brand-mark" href="#home" aria-label="Ahmed portfolio home">
+          <span class="brand-monogram">A<span>.</span></span>
+          <span class="brand-name">Ahmed<span class="brand-dot">/</span>AI</span>
+        </a>
+
+        <div class="nav-actions ms-auto order-lg-3">
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+            </svg>
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"></path>
+            </svg>
+            <span class="theme-label">Light mode</span>
+          </button>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2" id="primaryNav">
+          <ul class="navbar-nav mx-lg-auto">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section section-shell" id="home" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Artificial Intelligence Student</p>
+            <h1 id="hero-title">Building a future<br>with <span class="text-gradient">intelligent ideas.</span></h1>
+            <p class="hero-lead">Hi, I’m <strong>Ahmed</strong> — an Artificial Intelligence student exploring how data, algorithms, and thoughtful software can solve meaningful problems.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-lg" href="#projects">View My Projects <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-outline-secondary btn-lg" href="#contact">Contact Me <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="hero-footnote">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Curious by nature. Focused on becoming an AI Engineer.</span>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-visual" aria-label="Abstract neural network illustration" role="img">
+              <div class="visual-glow"></div>
+              <img class="neural-art" src="images/neural-network.svg" alt="">
+              <div class="code-card">
+                <div class="code-card-top"><span></span><span></span><span></span><small>learning.py</small></div>
+                <div class="code-lines" aria-hidden="true">
+                  <p><i>01</i> <b>class</b> <em>Intelligence</em>:</p>
+                  <p><i>02</i> &nbsp;&nbsp;<b>def</b> <em>learn</em>(self, data):</p>
+                  <p><i>03</i> &nbsp;&nbsp;&nbsp;&nbsp;patterns = <strong>analyze</strong>(data)</p>
+                  <p><i>04</i> &nbsp;&nbsp;&nbsp;&nbsp;<b>return</b> patterns</p>
+                </div>
+                <div class="code-cursor" aria-hidden="true"></div>
+              </div>
+              <div class="orbit-label orbit-label--top"><span class="orbit-dot"></span> MACHINE LEARNING</div>
+              <div class="orbit-label orbit-label--bottom"><span class="orbit-dot orbit-dot--purple"></span> HUMAN-CENTERED AI</div>
+              <div class="visual-index"><span>01</span><span class="visual-index-line"></span><span>04</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-scroll-cue" aria-hidden="true"><span></span> Scroll to explore</div>
+      </div>
+    </section>
+
+    <section class="section-shell about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A little about me</p>
+          <h2 id="about-title">Turning curiosity<br>into <span class="text-gradient">capability.</span></h2>
+        </div>
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7">
+            <article class="about-copy panel-card h-100">
+              <div class="academic-details">
+                <div><span>MAJOR</span><strong>Artificial Intelligence (AI)</strong></div>
+                <div><span>UNIVERSITY</span><strong>[Add your university name]</strong></div>
+              </div>
+              <p class="body-lead">I’m an undergraduate student majoring in Artificial Intelligence, building a strong foundation in programming, data, and intelligent systems.</p>
+              <p>My studies have introduced me to the ideas behind machine learning and the practical work of preparing data, designing databases, and developing software. I enjoy breaking complex problems into clear steps, testing ideas, and learning from the results.</p>
+              <p>I’m especially interested in Artificial Intelligence, Machine Learning, Data Science, databases, and Web Development—areas where problem-solving can lead to useful software.</p>
+              <p>I’m working toward a career as an AI Engineer. I’m especially interested in creating useful intelligent software that combines careful engineering with responsible use of data.</p>
+              <div class="about-tags" aria-label="Areas of interest">
+                <span>Problem-solving</span><span>Applied AI</span><span>Continuous learning</span>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-5">
+            <aside class="about-focus panel-card h-100">
+              <div class="focus-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48"><path d="M24 5v7m0 24v7M5 24h7m24 0h7M10.6 10.6l5 5m16.8 16.8 5 5m0-26.8-5 5m-16.8 16.8-5 5"></path><circle cx="24" cy="24" r="9"></circle><circle cx="24" cy="24" r="3"></circle></svg>
+              </div>
+              <p class="card-kicker">MY NORTH STAR</p>
+              <h3>Aspiring AI Engineer</h3>
+              <p>I’m developing the technical depth to turn ideas into reliable, helpful software—from the first question about data to a solution people can use.</p>
+              <div class="focus-divider"></div>
+              <div class="focus-meta"><span>Currently exploring</span><strong>AI · Data · Software</strong></div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading section-heading--split">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> What I’m learning</p><h2 id="skills-title">Skills &amp; <span class="text-gradient">toolkit.</span></h2></div>
+          <p class="section-note">A growing set of foundations for designing and building intelligent software. Skill levels are intentionally left open for personal editing.</p>
+        </div>
+        <div class="row g-3 skills-grid">
+          <div class="col-md-6 col-xl-4">
+            <article class="skill-card panel-card">
+              <div class="skill-card-heading"><span class="skill-symbol skill-symbol--violet">Py</span><div><p class="card-kicker">01 / CODE</p><h3>Programming Languages</h3></div></div>
+              <div class="skill-pills"><span>Python</span><span>JavaScript</span></div>
+              <p class="skill-note">Languages for writing logic, exploring ideas, and creating interactive experiences.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <article class="skill-card panel-card">
+              <div class="skill-card-heading"><span class="skill-symbol skill-symbol--cyan">&lt;/&gt;</span><div><p class="card-kicker">02 / INTERFACES</p><h3>Web Development</h3></div></div>
+              <div class="skill-pills"><span>HTML5</span><span>CSS3</span><span>Bootstrap 5</span></div>
+              <p class="skill-note">Responsive page structure, visual styling, and reusable layout components.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <article class="skill-card panel-card">
+              <div class="skill-card-heading"><span class="skill-symbol skill-symbol--amber">SQL</span><div><p class="card-kicker">03 / DATA STORAGE</p><h3>Database Technologies</h3></div></div>
+              <div class="skill-pills"><span>SQL</span><span>Relational design</span></div>
+              <p class="skill-note">Organizing structured information and asking clear questions of data.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <article class="skill-card panel-card">
+              <div class="skill-card-heading"><span class="skill-symbol skill-symbol--pink">AI</span><div><p class="card-kicker">04 / INTELLIGENCE</p><h3>AI &amp; Data Science</h3></div></div>
+              <div class="skill-pills"><span>Artificial Intelligence</span><span>Machine Learning</span><span>Data Mining</span></div>
+              <p class="skill-note">Core concepts for finding patterns and building data-informed systems.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <article class="skill-card panel-card">
+              <div class="skill-card-heading"><span class="skill-symbol skill-symbol--green">CS</span><div><p class="card-kicker">05 / FOUNDATIONS</p><h3>Computer Science Fundamentals</h3></div></div>
+              <div class="skill-pills"><span>Operating Systems</span><span>Networking basics</span></div>
+              <p class="skill-note">Understanding the systems and concepts that software depends on.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <article class="skill-card skill-card--invite panel-card">
+              <span class="invite-mark" aria-hidden="true">+</span>
+              <p class="card-kicker">ALWAYS IN PROGRESS</p>
+              <h3>Learning is part of the toolkit.</h3>
+              <p class="skill-note">This list can grow as I complete coursework and build more projects.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading section-heading--split">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> Selected coursework</p><h2 id="projects-title">Ideas in <span class="text-gradient">practice.</span></h2></div>
+          <p class="section-note">A collection of academic projects across AI, data, software, and systems. Select a focus area to explore.</p>
+        </div>
+
+        <div class="project-filters" role="group" aria-label="Filter projects by specialization">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All Projects</button>
+          <button class="filter-button" type="button" data-filter="artificial-intelligence" aria-pressed="false">Artificial Intelligence</button>
+          <button class="filter-button" type="button" data-filter="machine-learning" aria-pressed="false">Machine Learning</button>
+          <button class="filter-button" type="button" data-filter="data-science" aria-pressed="false">Data Science</button>
+          <button class="filter-button" type="button" data-filter="web-development" aria-pressed="false">Web Development</button>
+          <button class="filter-button" type="button" data-filter="database-systems" aria-pressed="false">Database Systems</button>
+          <button class="filter-button" type="button" data-filter="networking" aria-pressed="false">Networking</button>
+        </div>
+        <p class="filter-result" id="filterResult" aria-live="polite">Showing all 5 projects</p>
+
+        <div class="row g-4 project-grid" id="projectGrid">
+          <div class="col-md-6 col-xl-4 project-item" data-category="artificial-intelligence machine-learning">
+            <article class="project-card panel-card">
+              <div class="project-art project-art--neural" aria-hidden="true"><span class="art-orbit art-orbit--one"></span><span class="art-orbit art-orbit--two"></span><span class="art-node art-node--a"></span><span class="art-node art-node--b"></span><span class="art-node art-node--c"></span><span class="art-core">MLP</span><span class="art-caption">PREDICTIVE SYSTEMS / 01</span></div>
+              <div class="project-body">
+                <div class="project-topline"><span class="project-type">Artificial Intelligence</span><span class="project-number">01</span></div>
+                <h3>Industrial Failure Prediction – MLP</h3>
+                <p>An Artificial Neural Network project using a Multi-Layer Perceptron to predict potential industrial equipment failures.</p>
+                <div class="tech-tags"><span>Multi-Layer Perceptron</span><span>Neural Networks</span></div>
+                <button class="project-link" type="button" data-project="industrial-failure">View Details <span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4 project-item" data-category="machine-learning artificial-intelligence">
+            <article class="project-card panel-card">
+              <div class="project-art project-art--churn" aria-hidden="true"><div class="churn-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="churn-path"></span><span class="art-caption">CUSTOMER SIGNALS / 02</span><span class="churn-label">retention_model</span></div>
+              <div class="project-body">
+                <div class="project-topline"><span class="project-type">Machine Learning</span><span class="project-number">02</span></div>
+                <h3>Customer Churn Prediction</h3>
+                <p>A Machine Learning project that analyzes customer information to predict customer churn.</p>
+                <div class="tech-tags"><span>Machine Learning</span><span>Customer Information</span><span>Churn Prediction</span></div>
+                <button class="project-link" type="button" data-project="customer-churn">View Details <span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4 project-item" data-category="data-science">
+            <article class="project-card panel-card">
+              <div class="project-art project-art--data" aria-hidden="true"><div class="data-matrix"><span>01</span><span>—</span><span>0.8</span><span>0.2</span><span>—</span><span>1.0</span><span>0.4</span><span>0.6</span><span>01</span></div><span class="data-axis data-axis--x"></span><span class="data-axis data-axis--y"></span><span class="art-caption">CLEAN · TRANSFORM · EXPLORE / 03</span></div>
+              <div class="project-body">
+                <div class="project-topline"><span class="project-type">Data Science</span><span class="project-number">03</span></div>
+                <h3>Data Preprocessing and Analysis</h3>
+                <p>A Data Science project involving data profiling, missing-value handling, encoding, normalization, and PCA.</p>
+                <div class="tech-tags"><span>Data Profiling</span><span>Data Preparation</span><span>PCA</span></div>
+                <button class="project-link" type="button" data-project="data-preprocessing">View Details <span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4 project-item" data-category="networking">
+            <article class="project-card panel-card">
+              <div class="project-art project-art--network" aria-hidden="true"><svg viewBox="0 0 420 190" focusable="false"><path d="M210 47 90 132m120-85 120 85M90 132h240M210 47v104M90 132l120 19 120-19"></path><circle cx="210" cy="47" r="15"></circle><circle cx="90" cy="132" r="13"></circle><circle cx="330" cy="132" r="13"></circle><circle cx="210" cy="151" r="11"></circle><circle cx="150" cy="91" r="6"></circle><circle cx="270" cy="91" r="6"></circle></svg><span class="art-caption">CAMPUS CONNECTIVITY / 04</span><span class="network-label network-label--a">BUILDING A</span><span class="network-label network-label--b">BUILDING B</span></div>
+              <div class="project-body">
+                <div class="project-topline"><span class="project-type">Networking</span><span class="project-number">04</span></div>
+                <h3>University Network Design</h3>
+                <p>A computer networking project involving network topology and communication between university buildings.</p>
+                <div class="tech-tags"><span>Network Topology</span><span>Communication</span><span>Systems</span></div>
+                <button class="project-link" type="button" data-project="university-network">View Details <span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4 project-item" data-category="database-systems">
+            <article class="project-card panel-card">
+              <div class="project-art project-art--database" aria-hidden="true"><div class="db-table"><span>STUDENT</span><span>COURSE</span><span>ENROLLMENT</span><i></i><i></i><i></i></div><span class="db-link db-link--one"></span><span class="db-link db-link--two"></span><span class="art-caption">STRUCTURED DATA / 05</span></div>
+              <div class="project-body">
+                <div class="project-topline"><span class="project-type">Database Systems</span><span class="project-number">05</span></div>
+                <h3>Database Management System</h3>
+                <p>A database project involving structured data, SQL queries, and relational database design.</p>
+                <div class="tech-tags"><span>SQL</span><span>Relational Design</span><span>Queries</span></div>
+                <button class="project-link" type="button" data-project="database-system">View Details <span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 d-none" id="emptyProjects">
+            <div class="empty-state panel-card"><span class="empty-state-icon" aria-hidden="true">+</span><h3>No projects in this category yet</h3><p>This portfolio will grow as new projects are added. The project cards in index.html are ready to edit.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-shell">
+          <div class="row g-0">
+            <div class="col-lg-5 contact-intro">
+              <p class="eyebrow"><span class="eyebrow-line"></span> Let’s connect</p>
+              <h2 id="contact-title">Have an idea<br>to <span class="text-gradient">explore?</span></h2>
+              <p>I’m open to thoughtful conversations about AI, data, software, and learning. Send a note using the form.</p>
+              <div class="contact-placeholder">
+                <span class="placeholder-icon" aria-hidden="true">@</span>
+                <span><small>EMAIL ADDRESS</small><strong>[Add your email address]</strong></span>
+              </div>
+              <p class="placeholder-note">Replace this clearly marked placeholder with your preferred contact detail.</p>
+            </div>
+            <div class="col-lg-7">
+              <form class="contact-form" id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="fullName">Full Name <span aria-hidden="true">*</span></label>
+                    <input class="form-control" id="fullName" name="fullName" type="text" autocomplete="name" placeholder="Your name" required aria-describedby="fullNameError">
+                    <div class="field-error" id="fullNameError" aria-live="polite"></div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="emailAddress">Email Address <span aria-hidden="true">*</span></label>
+                    <input class="form-control" id="emailAddress" name="emailAddress" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="emailAddressError">
+                    <div class="field-error" id="emailAddressError" aria-live="polite"></div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="subject">Subject <span aria-hidden="true">*</span></label>
+                    <input class="form-control" id="subject" name="subject" type="text" placeholder="What would you like to discuss?" required aria-describedby="subjectError">
+                    <div class="field-error" id="subjectError" aria-live="polite"></div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="message">Message <span aria-hidden="true">*</span></label>
+                    <textarea class="form-control" id="message" name="message" rows="4" placeholder="Write your message here..." required aria-describedby="messageError"></textarea>
+                    <div class="field-error" id="messageError" aria-live="polite"></div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-primary btn-lg submit-button" type="submit">Check message <span aria-hidden="true">↗</span></button>
+                    <p class="form-note">Demo form only. A backend service is required to deliver messages.</p>
+                    <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#home">Ahmed<span>.</span></a>
+      <p>Designed with curiosity. Built with care.</p>
+      <span class="footer-year">Portfolio · <span id="currentYear">2026</span></span>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-describedby="projectModalDescription" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content project-modal-content">
+        <div class="modal-header">
+          <div><p class="card-kicker" id="projectModalCategory">PROJECT DETAILS</p><h2 class="modal-title" id="projectModalTitle">Project title</h2></div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close project details"></button>
+        </div>
+        <div class="modal-body">
+          <p id="projectModalDescription"></p>
+          <div class="modal-detail-grid">
+            <div class="modal-detail-block"><span>MAIN OBJECTIVE</span><p id="projectModalObjective"></p></div>
+            <div class="modal-detail-block"><span>PROJECT SPECIALIZATION</span><p id="projectModalSpecialization"></p></div>
+          </div>
+          <div class="modal-tech-wrap"><span>TECHNOLOGIES &amp; CONCEPTS</span><div class="tech-tags" id="projectModalTechnologies"></div></div>
+        </div>
+        <div class="modal-footer"><span class="modal-footnote">Academic project · Details can be expanded as the work develops</span><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button></div>
+      </div>
+    </div>
+  </div>
+
+  <noscript><div class="noscript-note">This portfolio uses JavaScript for project filters, project details, theme switching, and form validation. Enable JavaScript to use these features.</div></noscript>
+
+  <script src="https://code.jquery.com/jquery-3.8.0.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
